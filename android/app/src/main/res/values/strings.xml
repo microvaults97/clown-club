@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clown Club</string>
+
+    <string name="brand_title">CLOWN CLUB</string>
+    <string name="splash_tagline">LAPIDARY WORKSHOP</string>
+    <string name="splash_loading">POLISHING THE BENCH</string>
+
+    <string name="cta_play">PLAY</string>
+    <string name="cta_rules">RULES</string>
+    <string name="cta_settings">SETTINGS</string>
+    <string name="cta_workshop">WORKSHOP</string>
+    <string name="cta_collection">COLLECTION</string>
+    <string name="cta_menu">MENU</string>
+    <string name="cta_cut">TAP TO CUT</string>
+    <string name="cta_rotate">ROTATE</string>
+    <string name="cta_plane">PLANE</string>
+    <string name="cta_inspect">INSPECT</string>
+    <string name="cta_again">CUT AGAIN</string>
+    <string name="cta_resume">RESUME</string>
+    <string name="cta_close">CLOSE</string>
+    <string name="cta_cut_anyway">CUT ANYWAY</string>
+    <string name="cta_cancel">CANCEL</string>
+    <string name="cta_select">SELECT</string>
+    <string name="cta_unlock">UNLOCK</string>
+    <string name="chip_active">ACTIVE</string>
+
+    <string name="verdict_appraised">GEM APPRAISED</string>
+    <string name="verdict_uncut">LEFT UNCUT</string>
+    <string name="verdict_shattered">STONE SHATTERED</string>
+    <string name="verdict_fracture">FRACTURE AT 100 STRESS</string>
+
+    <string name="label_carat">CARAT</string>
+    <string name="label_clarity">CLARITY</string>
+    <string name="label_stress">STRESS</string>
+    <string name="label_cuts">CUTS</string>
+    <string name="label_dust">DUST</string>
+    <string name="label_best">BEST</string>
+    <string name="label_gems">GEMS</string>
+    <string name="label_facets">FACETS</string>
+    <string name="label_symmetry">SYMMETRY</string>
+
+    <string name="empty_not_cut">NOT CUT YET</string>
+    <string name="empty_bench_complete">THE BENCH IS COMPLETE</string>
+    <string name="hint_controls">ROTATE THE ROUGH · PICK A PLANE · THEN CUT</string>
+
+    <string name="pause_title">BENCH PAUSED</string>
+    <string name="risky_title">RISKY PASS</string>
+    <string name="rules_title">RULES</string>
+    <string name="settings_title">SETTINGS</string>
+    <string name="workshop_title">WORKSHOP</string>
+    <string name="collection_title">COLLECTION</string>
+
+    <string name="rules_step_1">1 · ROTATE THE ROUGH TO LINE UP THE FLAWS</string>
+    <string name="rules_step_2">2 · PLANE PICKS WHERE THE BLADE FALLS</string>
+    <string name="rules_step_3">3 · CUT CLEAN · FLAWS NEAR THE CUT RAISE STRESS</string>
+    <string name="rules_legend">CRIMSON CELLS ARE FLAWS INSIDE THE STONE</string>
+    <string name="rules_warning">STRESS 100 SHATTERS THE STONE</string>
+
+    <string name="setting_assist">ASSIST MARKERS</string>
+    <string name="setting_assist_note">FLAWS ALWAYS VISIBLE · PAYOUT x0.85</string>
+    <string name="setting_guides">PLANE GUIDES</string>
+    <string name="setting_guides_note">SHOW EVERY CANDIDATE PLANE</string>
+    <string name="setting_confirm">CUT CONFIRM</string>
+    <string name="setting_confirm_note">ASK BEFORE A RISKY PASS</string>
+
+    <string name="state_locked">LOCKED</string>
+    <string name="state_no_charges">NO CHARGES LEFT</string>
+    <string name="state_active_tool">ACTIVE TOOL</string>
+
+    <string name="cd_menu">MENU</string>
+    <string name="cd_pause">PAUSE</string>
+    <string name="cd_gem">POLISHED GEM</string>
+    <string name="cd_rough">ROUGH STONE</string>
+    <string name="cd_wheel">CUTTING WHEEL</string>
+    <string name="cd_shards">FRACTURED SHARDS</string>
+    <string name="cd_loupe">JEWELLER LOUPE</string>
+
+    <string name="fmt_dust">%1$s DUST</string>
+    <string name="fmt_payout">+ %1$s DUST</string>
+    <string name="fmt_duplicate">+10%% DUPLICATE BONUS</string>
+    <string name="fmt_target">TARGET %1$d FACETS</string>
+    <string name="fmt_rough">ROUGH %1$s</string>
+    <string name="fmt_preview">REMOVES %1$d CELLS · %2$d FLAWS · STRESS %3$s</string>
+    <string name="fmt_inspect">INSPECT %1$d</string>
+    <string name="fmt_counter">%1$d OF %2$d</string>
+    <string name="fmt_gems_cut">%1$d OF %2$d GEMS CUT</string>
+    <string name="fmt_facets_of">%1$d OF %2$d FACETS</string>
+    <string name="fmt_facets">%1$d FACETS</string>
+    <string name="fmt_symmetry">x%1$s</string>
+    <string name="fmt_percent">%1$d%%</string>
+    <string name="fmt_best">BEST %1$s</string>
+    <string name="fmt_next_rough">NEXT ROUGH: %1$s · %2$d FACETS</string>
+    <string name="fmt_tool_line">%1$s · %2$d CUTS</string>
+    <string name="fmt_tool_stats">CUTS %1$d · STRESS +%2$d · INSPECT %3$d</string>
+    <string name="fmt_stress_reach">STRESS WILL REACH %1$d</string>
+    <string name="fmt_stress_state">STRESS %1$d OF 100</string>
+    <string name="fmt_vault_added">%1$s JOINS THE VAULT</string>
+
+    <string name="gem_quartz">QUARTZ</string>
+    <string name="gem_amethyst">AMETHYST</string>
+    <string name="gem_topaz">TOPAZ</string>
+    <string name="gem_garnet">GARNET</string>
+    <string name="gem_sapphire">SAPPHIRE</string>
+    <string name="gem_emerald">EMERALD</string>
+    <string name="gem_ruby">RUBY</string>
+    <string name="gem_diamond">DIAMOND</string>
+
+    <string name="tool_steel_saw">STEEL SAW</string>
+    <string name="tool_garnet_wheel">GARNET WHEEL</string>
+    <string name="tool_corundum_lap">CORUNDUM LAP</string>
+    <string name="tool_diamond_scaife">DIAMOND SCAIFE</string>
+</resources>
